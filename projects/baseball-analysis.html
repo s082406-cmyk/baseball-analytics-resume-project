@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLB Payroll Analysis</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+h2 {
+    color: #f8fafc;
+}
+
+.accent {
+    color: #60a5fa;
+}
+
+section {
+    margin: 50px 0;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.number {
+    font-size: 36px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+.bar {
+    background: #3b82f6;
+    padding: 10px;
+    border-radius: 4px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.note {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a href="../index.html">
+    &larr; Back to Portfolio
+</a>
+
+<p class="accent">
+    BASEBALL ANALYTICS / PROJECT 01
+</p>
+
+<h1>Does MLB Team Payroll Influence Winning?</h1>
+
+<p>
+    Exploring the relationship between team
+    spending and regular-season performance.
+</p>
+
+<p class="note">
+    Practice project. All statistics below
+    are fictional and used for demonstration.
+</p>
+
+<section>
+<h2>Key Metrics</h2>
+
+<div class="metrics">
+
+    <div class="card">
+        <div class="number">30</div>
+        Teams in hypothetical sample
+    </div>
+
+    <div class="card">
+        <div class="number">$150M</div>
+        Example average payroll
+    </div>
+
+    <div class="card">
+        <div class="number">0.42</div>
+        Example correlation coefficient
+    </div>
+
+</div>
+</section>
+
+<section>
+<h2>01. Research Question</h2>
+
+<p>
+    Does spending more money on player salaries
+    lead to greater success on the baseball field?
+    This project demonstrates how payroll and
+    regular-season wins could be compared.
+</p>
+</section>
+
+<section>
+<h2>02. Methodology</h2>
+
+<ul>
+    <li>Collect team payroll data.</li>
+    <li>Collect regular-season win totals.</li>
+    <li>Clean and combine the datasets.</li>
+    <li>Calculate correlation.</li>
+    <li>Compare performance by payroll group.</li>
+</ul>
+</section>
+
+<section>
+<h2>03. Data Visualization</h2>
+
+<div class="card">
+
+<h3>Average Wins by Payroll Group</h3>
+
+<p>Low Payroll</p>
+<div class="bar" style="width:75%">75 wins</div>
+
+<p>Medium Payroll</p>
+<div class="bar" style="width:81%">81 wins</div>
+
+<p>High Payroll</p>
+<div class="bar" style="width:87%">87 wins</div>
+
+<p class="note">
+    Fictional demonstration data.
+    Bars use a scale of 0 to 100 wins.
+</p>
+
+</div>
+</section>
+
+<section>
+<h2>04. Key Findings</h2>
+
+<ul>
+    <li>
+        The example data illustrates a positive
+        relationship between payroll and wins.
+    </li>
+    <li>
+        Correlation alone does not establish
+        causation.
+    </li>
+    <li>
+        Player development, injuries, and roster
+        construction may also affect performance.
+    </li>
+</ul>
+</section>
+
+<section>
+<h2>05. Conclusion</h2>
+
+<p>
+    This demonstration illustrates how baseball
+    analytics research can be structured and
+    presented. Actual conclusions would require
+    verified data and statistical analysis.
+</p>
+</section>
+
+<a href="../index.html">
+    &larr; Back to Portfolio
+</a>
+
+</main>
+
+<footer>
+    Baseball Analytics Portfolio
+</footer>
+
+</body>
+</html>
