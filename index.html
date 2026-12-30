@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Analytics Portfolio</title>
+<title>Your Name | Analytics Project</title>
 
 <style>
 * {
@@ -13,166 +13,141 @@
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
     background: #0f172a;
     color: #e2e8f0;
+    font-family: Arial, sans-serif;
     line-height: 1.7;
 }
 
-nav {
-    padding: 20px 8%;
-    border-bottom: 1px solid #334155;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: #e2e8f0;
-    text-decoration: none;
-    margin-right: 20px;
-}
-
-header {
-    padding: 100px 8%;
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 24px;
 }
 
 h1 {
-    font-size: clamp(36px, 6vw, 60px);
-    margin: 10px 0;
+    font-size: 48px;
+    margin: 0;
+    line-height: 1.2;
 }
 
-h2 {
-    font-size: 32px;
-}
-
-.accent {
+.subtitle {
+    font-size: 28px;
     color: #60a5fa;
+    margin: 10px 0 25px;
+}
+
+.description {
+    max-width: 750px;
+    color: #cbd5e1;
+    font-size: 17px;
 }
 
 section {
-    padding: 50px 8%;
+    margin-top: 45px;
+    padding-top: 25px;
     border-top: 1px solid #334155;
 }
 
-.projects {
+.articles {
     display: grid;
     grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
+        repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 24px;
 }
 
 .card {
     background: #1e293b;
-    padding: 25px;
     border: 1px solid #334155;
     border-radius: 12px;
+    padding: 28px;
+    transition: 0.2s;
 }
 
 .card:hover {
     border-color: #60a5fa;
+    transform: translateY(-3px);
 }
 
-.button {
-    display: inline-block;
-    background: #2563eb;
-    color: white;
-    padding: 12px 24px;
-    border-radius: 6px;
+.category {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+a {
+    color: #60a5fa;
     text-decoration: none;
+    font-weight: bold;
 }
 
-footer {
-    text-align: center;
-    padding: 40px;
-    color: #94a3b8;
+a:hover {
+    text-decoration: underline;
 }
 </style>
 </head>
 
 <body>
 
-<nav>
-    <strong>Your Name</strong>
-    <div>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#articles">Articles</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
+<main>
 
-<header>
-    <p class="accent">DATA ANALYTICS PORTFOLIO</p>
-    <h1>Hi, I'm Your Name.</h1>
-    <h2>Turning Data Into Insights.</h2>
-    <p>
-        Exploring business problems through data,
-        research, and analytical thinking.
+    <h1>Your Name</h1>
+
+    <p class="subtitle">Baseball Analytics</p>
+
+    <p class="description">
+        A collection of independent analytics
+        projects focused on baseball, statistical
+        analysis, and data visualization.
+        Exploring meaningful questions through
+        data and quantitative research.
     </p>
-    <a class="button" href="#projects">
-        Explore My Work
-    </a>
-</header>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am interested in data analytics,
-        business intelligence, and research.
-        This portfolio showcases my analytical
-        projects and independent work.
-    </p>
-</section>
+    <section>
 
-<section id="projects">
-    <h2>Featured Projects</h2>
+        <h2>Featured Articles</h2>
 
-    <div class="projects">
+        <div class="articles">
 
-<div class="card">
-    <p class="accent">PROJECT 01</p>
-    <h3>MLB Payroll &amp; Team Success</h3>
-    <p>
-        Exploring the relationship between
-        team payroll and regular-season wins.
-    </p>
-    <a class="button"
-       href="projects/baseball-analysis.html">
-        View Project &rarr;
-    </a>
-</div>
+            <article class="card">
 
-        <div class="card">
-            <p class="accent">PROJECT 02</p>
-            <h3>Financial Data Analysis</h3>
-            <p>
-                Investigating financial trends
-                and key performance indicators.
-            </p>
-            <p>Coming Soon</p>
+                <div class="category">
+                    BASEBALL ANALYTICS
+                </div>
+
+                <h3>
+                    Does MLB Team Payroll
+                    Influence Winning?
+                </h3>
+
+                <p>
+                    Exploring the relationship
+                    between team payroll and
+                    regular-season performance.
+                </p>
+
+                <a href="projects/baseball-analysis.html">
+                    Read Article &rarr;
+                </a>
+
+            </article>
+
         </div>
 
-    </div>
-</section>
+    </section>
 
-<section id="articles">
-    <h2>Articles &amp; Research</h2>
-    <p>
-        A collection of independent research
-        and analytical articles.
-    </p>
-    <p>Coming Soon</p>
-</section>
-
-<section id="contact">
-    <h2>Let's Connect</h2>
-    <p>Contact information coming soon.</p>
-</section>
-
-<footer>
-    Your Name | Analytics Portfolio
-</footer>
+</main>
 
 </body>
 </html>
+
